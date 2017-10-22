@@ -19,6 +19,6 @@ VNP: {<VERB>(<CONJ|,><VERB>)*<NP>}`
 * Токенезация - lucene (SimpleAnalyzer + stop words from RussianAnalyzer (возможно стоит брать другой сет стоп слов))
 * Spelling - lucene
 * POS-tagging - [скрипт А.Григорьева](https://gist.github.com/alexeygrigorev/26c6ee078d33137c1fb6)
-* NP-extraction - ищем аналог на Java [питоновскому чанкеру с регулярными выражениями](http://blog.quibb.org/2010/01/nltk-regular-expression-parser-regexpparser/)
+* NP-extraction - ищем аналог на Java [питоновскому чанкеру с регулярными выражениями](http://blog.quibb.org/2010/01/nltk-regular-expression-parser-regexpparser/), для начала - совмещение предыдущей ссылки со [стэнфордским чанкером](https://nlp.stanford.edu/software/tokensregex.html)
 * Лемматизация - для русского языка - [потоновский pymorphy2](http://pymorphy2.readthedocs.io/en/latest/index.html)
 * Поиск синонимов - тоже питоновский wiki-ru-wordnet
